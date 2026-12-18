@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-moonloan-be7abdb3",
+  "title": "Moonloan",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-moonloan-be7abdb3-a.gbc",
+      "sha256": "be7abdb31cdbdf4a7e5bef747885ffc4f45f8ce44eb8ec3b0a7eae2be0cf1952",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Turn-based puzzle"
+  ],
+  "description": "Borrow dry time from the sun to raise the moon roads. Each trade sinks the other route, and every crossing has a limited supply.",
+  "controls": [
+    "D-pad walks one tile or repeats when held",
+    "Hold A to preview, release to trade",
+    "B cancels a preview or undoes one move",
+    "Start begins play or retries the crossing",
+    "Select shows the rules",
+    "A continues at a lighthouse"
+  ],
+  "instructions": "Guide a puffin to five lighthouses. Rescue a stranded crab on each crossing for a perfect return.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/moonloan",
+  "tags": [
+    "Game jam"
+  ]
+}
